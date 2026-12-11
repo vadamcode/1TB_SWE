@@ -1,0 +1,27 @@
+{
+  "model": "MobileNetV2 (ImageNet)",
+  "image": "sample/dog.jpg",
+  "ms": 1020,
+  "top5": [
+    {
+      "class": "Samoyed",
+      "probability": 0.5028
+    },
+    {
+      "class": "Pomeranian",
+      "probability": 0.2266
+    },
+    {
+      "class": "Arctic_fox",
+      "probability": 0.0619
+    },
+    {
+      "class": "keeshond",
+      "probability": 0.0237
+    },
+    {
+      "class": "wallaby",
+      "probability": 0.0116
+    }
+  ]
+}

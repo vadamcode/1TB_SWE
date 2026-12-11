@@ -1,0 +1,14 @@
+{
+  "model": "yolo11n.pt",
+  "frames": 480,
+  "seconds": 23.04,
+  "fps_processed": 20.8,
+  "detections_total": {
+    "person": 2371,
+    "bowl": 819
+  },
+  "max_objects_in_one_frame": {
+    "person": 5,
+    "bowl": 2
+  }
+}

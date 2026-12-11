@@ -1,0 +1,15 @@
+# Task 1, 2 - Hugging Face
+transformers>=4.45
+torch>=2.3
+librosa>=0.10
+# Task 3 - TensorFlow / Keras
+tensorflow>=2.17
+# Task 4 - Ultralytics YOLO (PyTorch) + OpenCV
+ultralytics>=8.3
+opencv-python>=4.9
+# Task 5 - Ollama Python client (Ollama app installed separately)
+ollama>=0.4
+# RecSys
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4

@@ -1,0 +1,38 @@
+Dataset: 90274 ratings, 610 users, 3650 movies (>= 5 ratings)
+Train 71971 / Test 18303 ratings, evaluated users: 592
+
+Model                               P@10    R@10  NDCG@10  Hit@10  Coverage
+Content-based                      0.012   0.008    0.014   0.096     55.1%
+User-based CF                      0.084   0.081    0.110   0.441      9.7%
+Item-based CF                      0.076   0.077    0.097   0.436     13.8%
+Hybrid (0.7 CF + 0.3 content)      0.085   0.085    0.108   0.483     17.5%
+Popular (baseline)                 0.058   0.046    0.072   0.326      1.7%
+Top in favourite genre             0.051   0.044    0.066   0.297      4.4%
+
+Demo - user 1 (favourite genre: Adventure), top liked movies:
+   Usual Suspects, The (1995)
+   X-Men (2000)
+   Road Warrior, The (Mad Max 2) (1981)
+   Gladiator (2000)
+   Blazing Saddles (1974)
+
+Hybrid (0.7 CF + 0.3 content) recommendations for user 1:
+   Little Mermaid, The (1989)
+   Terminator, The (1984)
+   Ferris Bueller's Day Off (1986)
+   Bug's Life, A (1998)
+   Aladdin (1992)
+
+Popular (baseline) recommendations for user 1:
+   Shawshank Redemption, The (1994)
+   Godfather, The (1972)
+   Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)
+   Schindler's List (1993)
+   Dark Knight, The (2008)
+
+'Also liked with' Toy Story (1995) (item-based CF):
+   Independence Day (a.k.a. ID4) (1996)
+   Jurassic Park (1993)
+   Star Wars: Episode IV - A New Hope (1977)
+   Forrest Gump (1994)
+   Men in Black (a.k.a. MIB) (1997)

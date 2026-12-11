@@ -1,0 +1,3 @@
+Explain in two sentences what a recommender system is.
+Write a Python one-liner that reverses a string.
+Translate to Turkish: "Machine learning models can run locally."
